@@ -1,9 +1,18 @@
+# dbt build artifacts
 target/
 dbt_modules/
+
+# Database credentials
 profiles.yml
 .env
+
+# Python caches and environments
 __pycache__/
 .venv/
+
+# Airflow temporary files
 airflow.db
 airflow-webserver.pid
+
+# System files
 .DS_Store
